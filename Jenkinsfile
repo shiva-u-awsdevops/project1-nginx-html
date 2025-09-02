@@ -4,11 +4,12 @@ pipeline {
     //     pollSCM('* * * * *')
     // }
     environment {
-        AWS_ACCOUNT_ID = '156172784305'
+        AWS_ACCOUNT_ID = '756811050401'
         AWS_REGION = 'ap-south-1'
-        ECR_REPO_NAME = 'acr-repo'
+        ECR_REPO_NAME = 'project1repo'
         IMAGE_TAG = 'latest'  // You can dynamically set the build version
-        ECR_URI = "${AWS_ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com/${ECR_REPO_NAME}:${IMAGE_TAG}"
+        ECR_URI = "${AWS_ACCOUNT_ID}.dkr.ecr.${AWS_git push origin master
+REGION}.amazonaws.com/${ECR_REPO_NAME}:${IMAGE_TAG}"
         EMAIL = "mohdaqib132@gmail.com"
     }
 
